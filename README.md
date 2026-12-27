@@ -4,7 +4,7 @@
 
 # NEXUS Intelligence
 
-> **[🚀 OPEN THE LIVE APPLICATION → https://ruhioki.github.io/NEXUS-Intelligence/](https://ruhioki.github.io/NEXUS-Intelligence/)**
+> **[🚀 OPEN THE LIVE APPLICATION → https://ruhiok.github.io/NEXUS-Intelligence/](https://ruhiok.github.io/NEXUS-Intelligence/)**
 
 **See the signal. Know what comes next.**
 
@@ -24,7 +24,7 @@ NEXUS Intelligence is a premium, browser-based financial data exploration projec
 
 ## Try it
 
-1. Open the [live application](https://ruhioki.github.io/NEXUS-Intelligence/).
+1. Open the [live application](https://ruhiok.github.io/NEXUS-Intelligence/).
 2. Explore the included illustrative retail-performance dataset.
 3. Filter by category, change sorting, search the records, and inspect the chart and generated observations.
 4. Choose **Import CSV** to analyze your own data.
@@ -57,7 +57,7 @@ This is an educational analytics project. Included financial figures are illustr
 
 ## Source
 
-[View the repository on GitHub](https://github.com/ruhioki/NEXUS-Intelligence)
+[View the repository on GitHub](https://github.com/ruhiok/NEXUS-Intelligence)
 
 ---
 
